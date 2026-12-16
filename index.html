@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hayat'a Özel 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff5fc;
+    color: #654568;
+    overflow-x: hidden;
+}
+
+:root {
+    --pink: #f6b9d7;
+    --purple: #c7a4e8;
+    --dark: #795184;
+    --light: #fff5fc;
+}
+
+/* ARKA PLAN */
+
+.background {
+    position: fixed;
+    inset: 0;
+    background:
+    radial-gradient(circle at 15% 20%, #ffe0ef, transparent 35%),
+    radial-gradient(circle at 85% 70%, #e9d5ff, transparent 35%),
+    linear-gradient(135deg, #fff5fc, #f9eaff);
+    z-index: -2;
+}
+
+.floating {
+    position: fixed;
+    bottom: -40px;
+    color: #e6a8d1;
+    opacity: .55;
+    pointer-events: none;
+    animation: floatUp linear infinite;
+    z-index: -1;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* GENEL */
+
+section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 34px;
+    color: #a66bb4;
+    margin-bottom: 18px;
+}
+
+.section-subtitle {
+    color: #a887aa;
+    margin-bottom: 45px;
+    font-size: 14px;
+}
+
+/* GİRİŞ */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    position: relative;
+}
+
+.top-label {
+    background: #ffffffa8;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #ad78b5;
+    border: 1px solid #f3d6ee;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 13vw, 115px);
+    color: #bd83c9;
+    font-weight: normal;
+    text-shadow: 0 5px 25px #e9c5ef;
+}
+
+.hero .birthday {
+    font-size: clamp(20px, 4vw, 30px);
+    color: #a16da8;
+    margin: 15px 0;
+}
+
+.hero-description {
+    max-width: 600px;
+    line-height: 2;
+    font-size: 14px;
+    color: #967d9a;
+    margin-top: 15px;
+}
+
+.main-button {
+    margin-top: 35px;
+    padding: 16px 35px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(120deg, #e9a9d0, #bd9be9);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px #d9b0e5;
+    transition: .3s;
+}
+
+.main-button:hover {
+    transform: translateY(-5px) scale(1.04);
+}
+
+.hero-heart {
+    font-size: 38px;
+    margin-top: 35px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+/* KARTLAR */
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+.card {
+    background: #ffffffb8;
+    border: 1px solid #f3d7ed;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 12px 40px #dcbce51c;
+    margin-bottom: 25px;
+    text-align: left;
+    line-height: 2;
+    font-size: 14px;
+    color: #846c8b;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px #d9b4e54d;
+}
+
+.card h3 {
+    color: #b27cbd;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.icon {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* MEKTUP */
+
+.letter {
+    background: linear-gradient(145deg, #fffafd, #f7eaff);
+    border: 2px dashed #d9b4e7;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+    line-height: 2.2;
+    color: #806987;
+    font-size: 14px;
+    box-shadow: 0 15px 40px #cda9df33;
+}
+
+.letter-title {
+    font-family: 'Great Vibes', cursive;
+    text-align: center;
+    font-size: 48px;
+    color: #b37dc1;
+    margin-bottom: 25px;
+}
+
+/* SÜRPRİZ */
+
+.surprise-box {
+    background: linear-gradient(135deg, #f8d7eb, #e8d5ff);
+    border-radius: 30px;
+    padding: 45px 25px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.surprise-box h2 {
+    color: #9864a7;
+    margin-bottom: 20px;
+}
+
+#surpriseText {
+    display: none;
+    color: #805c8d;
+    line-height: 2;
+    margin-top: 25px;
+    animation: appear .8s;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* KÜÇÜK NOTLAR */
+
+.notes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.note {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #cfa8e32b;
+    line-height: 1.9;
+    color: #967b9c;
+    transition: .3s;
+}
+
+.note:hover {
+    transform: rotate(-2deg) scale(1.03);
+}
+
+.note span {
+    font-size: 32px;
+}
+
+/* SON */
+
+.final {
+    background: linear-gradient(135deg, #f5cce3, #dfc9f5);
+    padding: 90px 25px;
+}
+
+.final h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    color: #9866a6;
+    font-weight: normal;
+}
+
+.final p {
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 2.2;
+    color: #805f89;
+    font-size: 14px;
+}
+
+footer {
+    padding: 25px;
+    color: #b28cb8;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* TELEFON */
+
+@media(max-width:600px) {
+    section {
+        padding: 65px 18px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<!-- GİRİŞ -->
+
+<header class="hero">
+
+    <div class="top-label">
+        ✨ SADECE SANA ÖZEL HAZIRLANDI ✨
+    </div>
+
+    <h1>Hayat</h1>
+
+    <div class="birthday">
+        İyi ki Doğdun! 🎂
+    </div>
+
+    <p class="hero-description">
+        Bu site, bugün biraz daha özel hissetmen,
+        yüzünde küçücük de olsa bir tebessüm oluşması
+        ve güzel bir doğum günü hatıran olması için
+        yalnızca senin adına hazırlandı. 💗
+    </p>
+
+    <button class="main-button" onclick="goToLetter()">
+        Senin İçin Hazırlananları Gör 💌
+    </button>
+
+    <div class="hero-heart">💗</div>
+
+</header>
+
+
+<!-- İLK MESAJ -->
+
+<section id="letter">
+
+    <h2 class="section-title">Önce Sana Bir Şey Söylemek İstiyorum 🌷</h2>
+
+    <p class="section-subtitle">
+        Belki küçük bir sürpriz ama içtenlikle hazırlandı...
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+
+            <span class="icon">🦋</span>
+
+            <h3>Merhaba Hayat...</h3>
+
+            Bazen insan hiç beklemediği bir zamanda,
+            hiç planlamadığı bir şekilde yeni insanlarla tanışır.
+            Kimi insanlarla uzun yıllar tanışık olursun ama
+            aranızda özel bir bağ oluşmaz.
+            Kimi insanlarla ise daha yeni tanışmış olsan bile
+            onlara güzel şeyler söylemek, onları mutlu etmek
+            ve hayatlarında güzel bir anıya dönüşmek istersin.
+
+            <br><br>
+
+            İşte bu site de tam olarak böyle bir düşüncenin ürünü.
+
+            Belki çok uzun zamandır tanışmıyoruz.
+            Belki birbirimizi daha yeni yeni tanıyoruz.
+            Ama bugün senin doğum günün olduğunu öğrenince
+            içimden sana sıradan bir doğum günü mesajından
+            biraz daha farklı bir şey hazırlamak geldi.
+
+            <br><br>
+
+            Çünkü bazen güzel bir şey yapmak için
+            yıllardır tanışıyor olmak gerekmez.
+            Bazen sadece insanın içinden gelmesi yeterlidir.
+
+            <br><br>
+
+            Umarım bu küçük sürpriz hoşuna gider.
+            Umarım okurken yüzünde güzel bir gülümseme oluşur.
+            Ve umarım bu site senin için güzel bir hatıra olur. 💗
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ANA MEKTUP -->
+
+<section>
+
+    <h2 class="section-title">Sana Küçük Bir Mektubum Var 💌</h2>
+
+    <p class="section-subtitle">
+        Biraz uzun olabilir ama her cümlesi güzel dileklerle dolu...
+    </p>
+
+    <div class="letter">
+
+        <div class="letter-title">Sevgili Hayat,</div>
+
+        Bugün senin günün...
+
+        Takvimde belki diğer günlerden biri gibi görünüyor
+        olabilir ama aslında bugün, dünyaya senin geldiğin gün.
+        Ve bence bu bile bugünü güzel kılmak için yeterli
+        bir sebep.
+
+        <br><br>
+
+        Öncelikle yeni yaşın kutlu olsun.
+        Umarım bu yeni yaşın sana daha önce hiç yaşamadığın
+        kadar güzel anılar, hiç beklemediğin kadar güzel
+        sürprizler ve kalbini gerçekten mutlu edecek insanlar
+        getirir.
+
+        <br><br>
+
+        Hayat, bazen insanın karşısına beklenmedik şeyler çıkarır.
+        Bazen güzel günler, bazen zor zamanlar, bazen de
+        hiç tahmin etmediğimiz insanlarla tanışmalar...
+
+        Ama dilerim senin karşına bundan sonra hep
+        sana iyi gelen insanlar çıkar.
+        Seni olduğun gibi kabul eden, düşüncelerine değer veren,
+        mutluluğunu önemseyen ve yanında kendin gibi
+        olabildiğin insanlar olsun çevrende.
+
+        <br><br>
+
+        Belki birbirimizi çok uzun zamandır tanımıyoruz.
+        Hatta belki birbirimiz hakkında öğreneceğimiz
+        daha çok şey var.
+        Ama insanın birine güzel bir dilekte bulunması için
+        onu yıllardır tanıması gerekmiyor.
+
+        Bazen sadece o kişinin mutlu olmasını istemek
+        bile yeterli oluyor.
+
+        <br><br>
+
+        Ben de bugün senin için bunu istiyorum.
+        Yüzünden gülümsemenin eksik olmadığı,
+        kendini değerli hissettiğin,
+        hayallerine biraz daha yaklaştığın,
+        her sabah yeni bir umutla uyandığın bir yaşın olsun.
+
+        <br><br>
+
+        Dilerim bu yaşında gözyaşların yalnızca mutluluktan,
+        kahkahaların ise en güzel anılardan olsun.
+        Kalbini yoran şeyler geride kalsın.
+        Kendini hiçbir zaman yetersiz hissetme.
+        Çünkü herkesin kendine özgü bir güzelliği,
+        bir hikâyesi ve dünyada ayrı bir yeri var.
+
+        <br><br>
+
+        Senin de kendine ait çok güzel bir hikâyen var Hayat.
+        Umarım bu hikâyenin bundan sonraki sayfaları
+        daha renkli, daha huzurlu ve daha umut dolu olur.
+
+        <br><br>
+
+        Belki bu siteyi açtığında çok büyük bir şey
+        beklemiyordun.
+        Ama bilmeni isterim ki bunu hazırlarken amacım
+        sana sadece doğum günün kutlu olsun demek değildi.
+        Biraz olsun farklı bir gün yaşamanı,
+        kendine özel hazırlanmış bir şey görmeni
+        ve güzel hissetmeni istedim.
+
+        <br><br>
+
+        Umarım beğenirsin.
+        Umarım bu küçük düşüncem seni mutlu eder.
+
+        <br><br>
+
+        Yeni yaşında bütün güzel dileklerin gerçek olsun.
+        İyi ki doğdun Hayat.
+        İyi ki bugün var olmuşsun. 💗
+
+        <br><br>
+
+        <div style="text-align:right;color:#b17cbd;">
+            Senin için güzel dileklerle... 🌸
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GÜZEL DİLEKLER -->
+
+<section>
+
+    <h2 class="section-title">Yeni Yaşından Dileklerim 🌙</h2>
+
+    <p class="section-subtitle">
+        Senin için kalpten gelen birkaç dilek...
+    </p>
+
+    <div class="container notes">
+
+        <div class="note">
+            <span>🌷</span>
+            <h3>Mutluluk</h3>
+            Her sabah uyandığında seni mutlu edecek
+            bir nedenin olsun. Küçük şeylerden büyük
+            mutluluklar çıkarabildiğin günlerin olsun.
+        </div>
+
+        <div class="note">
+            <span>🦋</span>
+            <h3>Özgürlük</h3>
+            Hayallerinin peşinden korkmadan gidebildiğin,
+            kendin olmaktan asla vazgeçmediğin
+            bir yaş geçirmeni diliyorum.
+        </div>
+
+        <div class="note">
+            <span>💜</span>
+            <h3>Huzur</h3>
+            İçinin rahat, kalbinin huzurlu,
+            zihninin güzel düşüncelerle dolu olduğu
+            günlerin çoğalsın.
+        </div>
+
+        <div class="note">
+            <span>✨</span>
+            <h3>Başarı</h3>
+            Emek verdiğin her şeyin karşılığını aldığın,
+            kendinle gurur duyduğun ve hayallerine
+            ulaştığın bir yıl olsun.
+        </div>
+
+        <div class="note">
+            <span>🌸</span>
+            <h3>Güzel İnsanlar</h3>
+            Hayatına seni anlayan, sana değer veren,
+            yanında kendini iyi hissettiğin
+            insanlar girsin.
+        </div>
+
+        <div class="note">
+            <span>💌</span>
+            <h3>Unutulmaz Anılar</h3>
+            Yıllar sonra bile hatırladığında
+            yüzünde gülümseme oluşturacak
+            anılar biriktirmeni diliyorum.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SÜRPRİZ KUTUSU -->
+
+<section>
+
+    <div class="surprise-box">
+
+        <h2>🎀 Sana Küçük Bir Sürprizim Var</h2>
+
+        <p>
+            Buraya kadar geldiysen bir de buna bak.
+            Belki de sitenin en tatlı kısmı burasıdır. 💗
+        </p>
+
+        <button class="main-button" onclick="showSurprise()">
+            Sürprizi Aç 🎁
+        </button>
+
+        <div id="surpriseText">
+
+            Hayat, unutma...
+
+            <br><br>
+
+            Her yeni yaş, yeniden başlamak için
+            yeni bir fırsattır.
+            Geçmişte ne yaşarsan yaşa,
+            önünde seni bekleyen birbirinden güzel
+            günler olabilir.
+
+            <br><br>
+
+            Kendine inan.
+            Hayallerinden vazgeçme.
+            Gülümsemeyi unutma.
+            Ve hiçbir zaman kendi değerini unutacak
+            kadar başkalarının düşüncelerine önem verme.
+
+            <br><br>
+
+            Senin için çok güzel bir yaş olsun.
+            İyi ki doğdun! 💗
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SON MEKTUP -->
+
+<section>
+
+    <h2 class="section-title">Son Birkaç Cümle... 🌸</h2>
+
+    <div class="letter">
+
+        Biliyor musun Hayat?
+
+        <br><br>
+
+        Bazen en güzel hediyeler, maddi değeri olan
+        şeylerden çok birinin senin için zaman ayırması,
+        düşünmesi ve içinden gelerek güzel bir şey
+        hazırlamasıdır.
+
+        <br><br>
+
+        Bu site belki çok büyük bir hediye değil.
+        Belki bir kutunun içinde değil,
+        belki eline alıp saklayabileceğin bir şey de değil.
+
+        Ama burada senin için ayrılmış bir zaman,
+        düşünülmüş cümleler ve güzel dilekler var.
+
+        <br><br>
+
+        Yeni tanışmış olmamıza rağmen böyle bir şey
+        hazırlamak istedim.
+        Çünkü bazen insanın içinden güzel bir şey yapmak gelir
+        ve bunun için özel bir sebep aramaz.
+
+        <br><br>
+
+        Umarım bu doğum gününde kendini özel,
+        mutlu ve değerli hissedersin.
+
+        <br><br>
+
+        Hayatının her döneminde karşına
+        güzel insanlar, güzel fırsatlar
+        ve güzel başlangıçlar çıkması dileğiyle...
+
+        <br><br>
+
+        <div style="text-align:center;font-size:27px;color:#bd83c9;">
+            İyi ki doğdun Hayat! 💗
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- KAPANIŞ -->
+
+<div class="final">
+
+    <h2>Nice Güzel Yaşlara Hayat...</h2>
+
+    <p>
+        Bugün senin günün.
+        Umarım bu küçük site, doğum gününün
+        güzel anılarından biri olur.
+
+        <br><br>
+
+        Yeni yaşın sana sağlık, mutluluk, huzur,
+        başarı ve kalbinin istediği bütün güzellikleri getirsin.
+
+        <br><br>
+
+        Unutma, bu site sadece senin için hazırlandı.
+        Çünkü bugün senin günün ve bugün güzel şeyleri
+        hak ediyorsun.
+
+        <br><br>
+
+        <strong>İyi ki doğdun, iyi ki varsın Hayat. 🎂💗</strong>
+    </p>
+
+    <div style="font-size:40px;margin-top:25px;">
+        🌸 🦋 💗 🦋 🌸
+    </div>
+
+</div>
+
+<footer>
+    Hayat'a özel, güzel dileklerle hazırlandı. 💌
+    <br><br>
+    © Sadece senin için...
+</footer>
+
+
+<script>
+
+// MEKTUBA GİT
+
+function goToLetter() {
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// SÜRPRİZİ AÇ
+
+function showSurprise() {
+    const surprise = document.getElementById("surpriseText");
+
+    surprise.style.display = "block";
+
+    surprise.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+}
+
+// UÇUŞAN KALPLER
+
+const symbols = ["💗", "💕", "🌸", "✨", "🦋", "💜"];
+
+function createFloating() {
+
+    const item = document.createElement("div");
+
+    item.className = "floating";
+
+    item.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    item.style.left = Math.random() * 100 + "vw";
+
+    item.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    item.style.animationDuration =
+        (7 + Math.random() * 9) + "s";
+
+    document.body.appendChild(item);
+
+    setTimeout(() => {
+        item.remove();
+    }, 16000);
+}
+
+setInterval(createFloating, 700);
+
+</script>
+
+</body>
+</html>
